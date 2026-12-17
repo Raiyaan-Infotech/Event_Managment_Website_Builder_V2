@@ -5,8 +5,8 @@ import { AppQueryProvider } from "@/components/providers/query-provider";
 import { NetworkStatusGuard } from "@/components/status-pages/network-status-guard";
 
 export const metadata: Metadata = {
-  title: "EventCraft Website Builder",
-  description: "Vendor website builder portal",
+  title: { default: "Event Invite Website Builder", template: "%s · Event Invite Website Builder" },
+  description: "Build and publish your event company's website.",
 };
 
 export default function RootLayout({
